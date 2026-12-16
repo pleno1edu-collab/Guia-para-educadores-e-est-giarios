@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Museu da Imaginação: guia do educador</title>
+<meta name="claude:search" content="App de bolso para novos educadores e estagiários do Museu da Imaginação, com como receber escolas, faixas etárias e uma ficha curta de cada espaço com o que tem na sala, conteúdo essencial, dicas de mediação por idade, cuidados e curiosidades. Visual colorido de museu infantil, com prédio roxo, faixas coloridas e cartões brancos sobre fundo creme. Parece um manual de onboarding ou guia de treinamento em formato de app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:#f5f0e6;--card:#fff;--ink:#1f2f5c;--soft:#4b5578;--line:#e6ddcb;--warn:#fff1ee;--sh:#f5c22c;--roxo:#6b2fb3;--roxo2:#7d3cc8;--lar:#f7861c;--azul:#3a86e0;--verde:#5bbd4a;--verm:#e0423a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#17132b;--card:#241f3d;--ink:#ece8ff;--soft:#b9b3d6;--line:#3a3360;--warn:#3a1f2a;--sh:#5a1f9a}}
+:root[data-theme=dark]{--bg:#17132b;--card:#241f3d;--ink:#ece8ff;--soft:#b9b3d6;--line:#3a3360;--warn:#3a1f2a;--sh:#5a1f9a;color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}
+html{-webkit-text-size-adjust:100%}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:calc(84px + env(safe-area-inset-bottom));padding-top:env(safe-area-inset-top)}
+h1,h2,h3,h4{font-weight:900;line-height:1.1;margin:0}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--lar);outline-offset:2px}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+.card{background:var(--card);border-radius:18px;padding:18px;box-shadow:0 3px 0 var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(#58a8ea,#8cc4f0 70%);position:relative;overflow:hidden}
+.hero svg{display:block;width:100%;height:auto}
+.hero .t{position:absolute;left:16px;bottom:22px;color:#fff}
+.hero .t b{display:block;font-family:Quicksand,sans-serif;font-size:clamp(30px,8vw,50px);line-height:1;text-shadow:0 3px 0 rgba(40,10,80,.45)}
+.hero .t span{display:inline-block;margin-top:8px;background:#fff;color:var(--roxo);font-weight:900;font-size:13px;padding:4px 12px;border-radius:99px}
+.stripe{height:8px;background:linear-gradient(90deg,#6fa8dc 0 8%,#d9916a 0 16%,#f7861c 0 24%,#9fcf55 0 32%,#f5c22c 0 40%,#e35a5a 0 48%,#a24a7e 0 56%,#3a86e0 0 64%,#8c7ed6 0 72%,#2fa65b 0 80%,#f3a21c 0 88%,#3e7a8c 0 100%)}
+</style>
+<header class="hero">
+<svg viewBox="0 0 400 230" aria-hidden="true">
+<ellipse cx="70" cy="40" rx="50" ry="18" fill="#fff"/><ellipse cx="250" cy="28" rx="60" ry="16" fill="#fff"/><ellipse cx="340" cy="70" rx="36" ry="10" fill="#cfe6fa"/>
+<rect x="150" y="60" width="200" height="110" fill="#5a1f9a"/><rect x="134" y="66" width="22" height="104" fill="#6b2fb3"/><rect x="330" y="30" width="44" height="140" fill="#6b2fb3"/>
+<g fill="#454f6b"><rect x="162" y="74" width="160" height="12"/><rect x="162" y="100" width="160" height="12"/><rect x="162" y="126" width="160" height="12"/></g>
+<g fill="#f7861c"><rect x="162" y="88" width="160" height="8"/><rect x="162" y="114" width="160" height="8"/><rect x="162" y="140" width="160" height="8"/></g>
+<circle cx="372" cy="128" r="22" fill="#4c9a3a"/><circle cx="382" cy="112" r="16" fill="#5fb24a"/>
+<rect x="0" y="160" width="400" height="70" fill="#7a35c4"/>
+<g stroke="#6a2bb0" stroke-width="1.5"><path d="M0 178h400M0 196h400M0 214h400"/></g>
+<g transform="translate(290 196)"><circle r="52" fill="#3a8ee6"/><path d="M0 0L-52 0A52 52 0 0 1 -26 -45Z" fill="#f3a21c"/><path d="M0 0L0 52A52 52 0 0 1 -52 0Z" fill="#f3a21c"/><path d="M0 0L52 0A52 52 0 0 1 0 52Z" fill="#5bbd4a"/><circle r="30" fill="#fff"/><rect x="-18" y="-22" width="36" height="50" rx="18" fill="#e9ecf1"/></g>
+<g fill="#4a8f2c"><circle cx="10" cy="230" r="8"/><circle cx="30" cy="230" r="8"/><circle cx="50" cy="230" r="8"/><circle cx="70" cy="230" r="8"/><circle cx="90" cy="230" r="8"/><circle cx="110" cy="230" r="8"/><circle cx="130" cy="230" r="8"/><circle cx="150" cy="230" r="8"/><circle cx="170" cy="230" r="8"/><circle cx="190" cy="230" r="8"/><circle cx="210" cy="230" r="8"/><circle cx="350" cy="230" r="8"/><circle cx="370" cy="230" r="8"/><circle cx="390" cy="230" r="8"/></g>
+</svg>
+<div class="t"><b>Museu da<br>Imaginação</b><span>Guia do educador</span></div>
+</header>
+<div class="stripe"></div>
+
+<style>
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--card);border-top:2px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px;min-height:60px;text-decoration:none;color:var(--soft);font-size:13px;font-weight:800}
+nav.tabs a svg{width:24px;height:24px}
+nav.tabs a[aria-current]{color:var(--roxo2)}
+section.view{display:none;padding:22px 0 10px}section.view.on{display:block}
+.ttl{font-size:clamp(30px,7vw,42px);margin:6px 0 14px;text-shadow:0 3px 0 var(--sh)}
+.kick{display:inline-block;background:var(--ink);color:var(--bg);font-weight:900;font-size:13px;padding:3px 12px;border-radius:99px}
+.lead{font-size:17px;margin:0 0 14px}
+.note{font-size:14px;color:var(--soft);margin-top:18px}
+</style>
+
+<main class="wrap">
+
+<style>
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.stats .card{padding:12px;text-align:center}
+.stats b{display:block;font-size:30px;font-weight:900;line-height:1;color:var(--roxo2)}
+.stats span{font-size:13px;color:var(--soft);font-weight:700}
+.go{display:grid;gap:10px;margin-top:4px}
+.go a{display:flex;align-items:center;gap:14px;text-decoration:none;color:inherit}
+.go a i{flex:none;width:46px;height:46px;border-radius:14px;display:grid;place-items:center;color:#fff;font-style:normal;font-weight:900}
+.go a b{display:block;font-size:17px}.go a span{color:var(--soft);font-size:14px}
+.how{margin-top:14px}
+.how ol{margin:6px 0 0;padding-left:20px}.how li{margin:4px 0}
+</style>
+<section class="view" id="v-inicio">
+<span class="kick">Bem-vindo à equipe</span>
+<h1 class="ttl">Seu primeiro contato com as exposições</h1>
+<p class="lead">Um resumo de cada espaço para você chegar à sala sabendo o que tem nela, o que é importante contar e como conversar com cada idade. Não é para decorar: é para consultar antes de mediar.</p>
+<div class="stats">
+<div class="card"><b>19</b><span>espaços</span></div>
+<div class="card"><b>3</b><span>andares</span></div>
+<div class="card"><b>4</b><span>faixas de mediação</span></div>
+</div>
+<div class="go">
+<a class="card" href="#rotina"><i style="background:var(--azul)">1</i><div><b>Como receber uma escola</b><span>Acolhimento, combinados e conduta</span></div></a>
+<a class="card" href="#faixas"><i style="background:var(--lar)">2</i><div><b>Faixas etárias</b><span>Como a conversa muda do berçário ao Ensino Médio</span></div></a>
+<a class="card" href="#espacos"><i style="background:var(--roxo)">3</i><div><b>Os espaços</b><span>Ficha de cada sala, por andar, com busca</span></div></a>
+</div>
+<div class="card how">
+<h3>Como ler cada ficha</h3>
+<ol>
+<li><b>Resumo:</b> a ideia da sala em duas frases.</li>
+<li><b>Na sala:</b> os ambientes e aparelhos.</li>
+<li><b>O essencial:</b> o que todo educador precisa saber.</li>
+<li><b>Mediação:</b> sugestões por faixa etária.</li>
+<li><b>Atenção:</b> segurança e cuidados.</li>
+<li><b>Curiosidades:</b> para puxar conversa.</li>
+</ol>
+</div>
+<p class="note">Itens marcados como "a confirmar" dependem da coordenação do Educativo. Na dúvida, pergunte a um Educador Pleno.</p>
+</section>
+
+<style>
+.blk{margin-bottom:12px}
+.blk h3{font-size:20px;margin-bottom:8px;display:flex;gap:10px;align-items:center}
+.blk h3 i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--c,var(--azul));color:#fff;display:grid;place-items:center;font-style:normal;font-size:15px}
+.blk ul,.blk ol{margin:0;padding-left:20px}.blk li{margin:6px 0}
+.blk li::marker{color:var(--c,var(--azul));font-weight:900}
+</style>
+<section class="view" id="v-rotina">
+<span class="kick">Rotina</span>
+<h2 class="ttl">Como receber uma escola</h2>
+<div class="card blk" style="--c:var(--azul)"><h3><i>1</i>Antes da turma chegar</h3><ol>
+<li>Pegue o <b>roteiro da escola</b>: nome, idades, itinerário de espaços e horários.</li>
+<li>Leia a ficha dos espaços do roteiro neste guia.</li>
+<li>Confira se algum espaço do dia tem regra especial (veja abaixo).</li>
+</ol></div>
+<div class="card blk" style="--c:var(--lar)"><h3><i>2</i>Acolhimento</h3><ol>
+<li>Apresente-se para alunos e professores.</li>
+<li>Passe os <b>combinados</b>: andar junto, ouvir quem está falando, cuidar dos materiais.</li>
+<li>Ao chegar em cada espaço, peça para a turma <b>sentar</b> antes de começar.</li>
+<li>Professores e responsáveis ficam <b>sempre com as crianças</b> e avisam se precisarem sair.</li>
+<li>Convide os professores a participar da conversa.</li>
+</ol></div>
+<div class="card blk" style="--c:var(--verde)"><h3><i>3</i>Durante a mediação</h3><ul>
+<li><b>Pergunte antes de explicar:</b> o que estão estudando? O que acham que essa sala mostra?</li>
+<li>Adapte a linguagem à idade (veja a aba Faixas).</li>
+<li>Ligue o conteúdo ao dia a dia: comida, casa, escola, cidade.</li>
+<li>Nem sempre dá para explicar tudo. Deixar explorar e despertar curiosidade já é uma boa mediação.</li>
+<li>Em salas de percurso (trilha, arvorismo), converse <b>antes e depois</b>, não no meio.</li>
+</ul></div>
+<div class="card blk" style="--c:var(--verm)"><h3><i>!</i>Conduta</h3><ul>
+<li>Não toque nas crianças sem necessidade.</li>
+<li>Quando precisar tocar (por exemplo, para colocar o cinto da escalada), <b>avise onde vai tocar</b> e pergunte se está apertado ou machucando.</li>
+<li>Ajudar a criança a escalar é papel do responsável, não do educador.</li>
+<li>Não dê orientações de saúde, remédios ou dietas ao público, mesmo nos espaços sobre corpo e alimentação.</li>
+</ul></div>
+<div class="card blk" style="--c:var(--roxo)"><h3><i>★</i>Espaços com regras especiais</h3><ul>
+<li><b>Escalando o Mundo:</b> equipamento de segurança só com mediador capacitado; regras de idade por montanha.</li>
+<li><b>Pequenos Construtores:</b> limite de subida e sapatos fora no piso superior.</li>
+<li><b>Nós Plantamos o Futuro:</b> percurso de arvorismo.</li>
+<li><b>Formigas em Ação:</b> sessões a cada 30 minutos, com agendamento.</li>
+<li><b>Missão Kepler:</b> desafio com tempo máximo de 20 minutos.</li>
+<li><b>ImaginEinstein e Volta ao Mundo:</b> espaços com rádio.</li>
+<li><b>Oficina da Imaginação:</b> o que for feito só com PlayMais a criança pode levar para casa.</li>
+</ul></div>
+</section>
+
+<style>
+.fx{display:grid;gap:10px}
+.fx .card{border-left:8px solid var(--c)}
+.fx h3{font-size:19px}
+.fx small{display:block;color:var(--soft);font-weight:800;margin:2px 0 6px}
+.fx p{margin:0}
+</style>
+<section class="view" id="v-faixas">
+<span class="kick">Faixas etárias</span>
+<h2 class="ttl">Cada idade, uma conversa</h2>
+<p class="lead">As fichas usam as etapas escolares. Na Educação Infantil, a BNCC divide as crianças em três grupos.</p>
+<div class="fx" id="fx"></div>
+</section>
+
+<style>
+.search{position:relative;margin:4px 0 12px}
+.search input{width:100%;font-size:16px;min-height:50px;padding:10px 14px 10px 44px;border-radius:14px;border:2px solid var(--line);background:var(--card)}
+.search svg{position:absolute;left:14px;top:15px;width:20px;height:20px;color:var(--soft)}
+.floors{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:6px}
+.floors button{flex:none;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:900;cursor:pointer}
+.floors button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.fh{display:flex;align-items:baseline;gap:10px;margin:20px 0 10px;font-size:24px}
+.fh small{font-size:14px;color:var(--soft);font-weight:700}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.sp{display:block;text-decoration:none;color:inherit;background:var(--card);border-radius:16px;box-shadow:0 3px 0 var(--line);border-top:8px solid var(--c);padding:14px 16px}
+.sp b{display:block;font-size:18px;font-weight:900;line-height:1.2}
+.sp span{display:block;color:var(--soft);font-size:14px;margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{font-size:12px;font-weight:900;padding:3px 9px;border-radius:99px;background:var(--c,var(--roxo));color:#fff;white-space:nowrap}
+.tag.w{background:var(--verm)}
+.empty{text-align:center;color:var(--soft);padding:30px 0}
+</style>
+<section class="view" id="v-espacos">
+<span class="kick">Exposições</span>
+<h2 class="ttl">Os espaços</h2>
+<div class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Buscar espaço, assunto ou experimento" aria-label="Buscar"></div>
+<div class="floors" id="floors"></div>
+<div id="list"></div>
+</section>
+
+<style>
+.back{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:6px 14px;border-radius:99px;border:2px solid var(--line);background:var(--card);font-weight:900;text-decoration:none;color:inherit}
+.dh{margin:14px 0;border-radius:20px;padding:20px;background:var(--c);color:#fff}
+.dh small{font-weight:900;opacity:.9}
+.dh h2{font-size:clamp(28px,7vw,40px);margin:4px 0 8px}
+.dh p{margin:0;font-size:17px}
+.dh .tag{background:rgba(255,255,255,.22)}
+.sec{margin:12px 0}
+.sec h3{font-size:20px;margin-bottom:10px}
+.rooms{display:grid;gap:8px}
+.rooms div{border-left:5px solid var(--c);padding:6px 0 6px 12px}
+.rooms div b{display:block}
+.rooms div span{color:var(--soft);font-size:15px}
+.rooms h4{font-size:15px;color:var(--c);margin:12px 0 2px}
+.ess{margin:0;padding-left:20px}.ess li{margin:7px 0}.ess li::marker{color:var(--c)}
+.segs{display:flex;gap:6px;overflow-x:auto;margin-bottom:10px;padding-bottom:2px}
+.segs button{flex:none;min-height:44px;padding:6px 14px;border-radius:12px;border:2px solid var(--line);background:var(--card);font-weight:800;cursor:pointer;font-size:15px}
+.segs button[aria-pressed=true]{background:var(--c);border-color:var(--c);color:#fff}
+.warn{background:var(--warn);border-radius:16px;padding:16px;border-left:6px solid var(--verm)}
+.warn h3{color:var(--verm)}
+.warn ul{margin:0;padding-left:20px}.warn li{margin:6px 0}
+.curs{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.curs div{background:var(--card);border-radius:14px;padding:12px 14px;box-shadow:0 3px 0 var(--line);border-top:4px solid var(--c);font-size:15px}
+.tip{background:var(--card);border-radius:16px;padding:16px;border-left:6px solid var(--verde);box-shadow:0 3px 0 var(--line)}
+.tip h3{color:var(--verde)}.tip p{margin:0}
+.pend{border:2px dashed var(--line);border-radius:14px;padding:12px 14px;color:var(--soft);font-size:14px}
+.pend b{color:var(--ink)}
+.pend ul{margin:4px 0 0;padding-left:18px}
+.nextp{display:flex;justify-content:space-between;gap:8px;margin-top:18px}
+.nextp a{flex:1;text-align:center}
+</style>
+<section class="view" id="v-det"><div id="det"></div></section>
+
+</main>
+
+<nav class="tabs" aria-label="Seções">
+<a href="#inicio" data-v="inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M3 11l9-7 9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg>Início</a>
+<a href="#rotina" data-v="rotina"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>Rotina</a>
+<a href="#faixas" data-v="faixas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="7" cy="8" r="2.5"/><circle cx="16" cy="6" r="3"/><path d="M3 20c0-3 2-5 4-5s4 2 4 5M10 20c0-4 3-7 6-7s5 3 5 7"/></svg>Faixas</a>
+<a href="#espacos" data-v="espacos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 21V9l8-5 8 5v12"/><path d="M4 15h16M9 21v-6M15 21v-6"/></svg>Espaços</a>
+</nav>
+
+<script>
+{
+
+const FX=[
+['Bebês','0 a 1 ano e 6 meses','#d9916a','Tudo é sensorial: sons, texturas, cores, movimento. Fale pouco, mostre muito e convide o responsável a brincar junto.'],
+['Crianças bem pequenas','1 ano e 7 meses a 3 anos e 11 meses','#f3a21c','Histórias, imitação de animais e brincadeiras de faz de conta. Uma ideia por vez.'],
+['Crianças pequenas','4 a 5 anos e 11 meses','#f7861c','Já contam o que sabem: comece perguntando. Perguntas curtas, comparações com o dia a dia, desafios simples em grupo.'],
+['Fundamental I','1º ao 5º ano (6 a 10 anos)','#5bbd4a','Curiosos e participativos. Desafios, voluntários, classificações ("quem tem penas?") e uma explicação curta depois da exploração.'],
+['Fundamental II','6º ao 9º ano (11 a 14 anos)','#3a86e0','Gostam de saber o porquê. Use conceitos da escola (história, ciências, geometria) e faça a turma levantar hipóteses.'],
+['Ensino Médio','15 a 17 anos','#6b2fb3','Conversa de igual para igual: roda de conversa, temas atuais (clima, consumo, tecnologia), ligação com profissões e com o vestibular.']];
+document.getElementById('fx').innerHTML=FX.map(([t,i,c,d])=>`<div class="card" style="--c:${c}"><h3>${t}</h3><small>${i}</small><p>${d}</p></div>`).join('');
+
+const FL=[['terreo','Térreo'],['andar1','1º andar'],['andar2','2º andar']];
+const I='Infantil',F1='Fund. I',F2='Fund. II',EM='Médio';
+const S=[
+{id:'rio-limpo',f:'terreo',c:'#3a86e0',n:'Missão: Rio Limpo',r:'Espaço em parceria com a Sabesp. Mostra por que o esgoto não pode ir direto para o rio e como ele é tratado antes de a água voltar ao Rio Tietê.',
+sala:[['Sala 1 · Encanamentos','Organizar os canos e separar a água da chuva da que precisa de tratamento.'],['Sala 2 · Tratamento','As etapas do tratamento do esgoto.'],['Sala 3 · O rio','Pintar um peixe ou criar um animal com formas geométricas e vê-lo nadar no rio projetado.']],
+e:['No Brasil, água da chuva e esgoto correm em redes separadas: a chuva vai para córregos e rios; o esgoto vai para a estação de tratamento.','Jogar lixo no bueiro ou ligar esgoto na rede de chuva polui o rio diretamente.','Tratamento em resumo: grades e caixas de areia retiram o lixo e a areia, tanques separam o lodo, bactérias "comem" a sujeira orgânica e a água tratada volta ao rio.','Não vão no vaso nem na pia: óleo de cozinha, cotonete, fio dental, cabelo, lenço umedecido.'],
+m:[[I,['Na Sala 3, pergunte o que o peixe precisa para viver feliz no rio.','"Para onde vai a água quando damos descarga?"']],[F1,['Na Sala 1, desafie: qual cano leva a chuva e qual leva o esgoto?','Monte com a turma a lista do que não pode ir no ralo.']],[F2,['Ligue saneamento a saúde: doenças transmitidas por água contaminada.','Por que o Tietê está poluído na cidade de São Paulo?']],[EM,['Debata saneamento como direito e desafio das cidades brasileiras.']]],
+p:['Não recebemos material próprio deste espaço: a ficha foi montada a partir do guia dos freelancers.']},
+
+{id:'baby',f:'terreo',c:'#d9916a',n:'Espaço Baby Sensorial',t:['0 a 5 anos'],r:'Espaço de interação sensorial para a primeira infância, ambientado na savana africana: encaixes, sons e texturas para explorar com o corpo todo.',
+sala:[['Brinquedos Montessori','Inspirados em Maria Montessori: brincar com autonomia, liberdade com limites, respeito ao ritmo da criança.'],['Circuito do Elefante Maestro','Música: xilofone, clava pan, cordas, percussão e sons da natureza na parede.'],['Circuito do Macaco Esperto','Coordenação motora fina: circuitos de arame na parede e caixas de encaixe (forma, tamanho, peso).'],['Circuito da Girafa Ginasta','Coordenação motora grossa: agarras e subir e descer na girafa; força e equilíbrio.'],['Circuito do Leão Felpudo','Texturas: sentir com mãos e pés o macio, o áspero, o frio e o quente.']],
+e:['O espaço é organizado pelas faixas da BNCC para a Educação Infantil (veja a aba Faixas).','Aqui a criança aprende fazendo: a mediação é convidar, não explicar.','Cada circuito trabalha uma habilidade: música, motora fina, motora grossa e tato.'],
+m:[['Bebês',['Estimule engatinhar, sentar e pegar objetos.','Explore os sons dos instrumentos e do próprio corpo.','Mostre os animais e imite os sons: o rugido do leão, a "risada" da hiena.']],['Bem pequenas',['Conte uma história usando os objetos do espaço como efeitos sonoros.','Brincadeira: "Furou o pneu do jipe e apareceu o…" A criança vai até o animal sorteado e o imita.','No Leão Felpudo, divida em grupos para comparar o macio e o áspero.']],['Pequenas',['Comece pelo que já sabem da savana e depois traga curiosidades.','Perguntas: para que serve a tromba do elefante? Que som o leão faz? Existem zebras com listras iguais?']]],
+cur:['As listras de cada zebra são únicas, como uma impressão digital.','A girafa dorme só alguns minutos por dia, para ficar sempre alerta.','O elefante usa a tromba para beber, coçar os olhos e pegar objetos, e passa até 16 horas por dia comendo.','O suricato mede uns 30 cm e é resistente ao veneno do escorpião.','O rugido do leão é ouvido a quilômetros de distância.','O Brasil também tem savana: o Cerrado.'],
+p:['Regras de higiene, calçados, lotação e presença do responsável: a confirmar.']},
+
+{id:'construtores',f:'terreo',c:'#f7861c',n:'Pequenos Construtores',t:['Segurança'],w:1,r:'Crianças e adultos viram trabalhadores de uma obra e aprendem na prática sobre elétrica, hidráulica e o arco romano, uma das bases da engenharia.',
+sala:[['Arco Romano','Montar arcos com peças de espuma.'],['Tubos de Ventilação','Mover as placas para a bolinha cair no lugar certo.'],['Criando sua casa','Desenhar o próprio projeto de casa.'],['Subindo material e escorregando entulho','Carregar material sem tanta força e jogar o entulho no lugar certo.'],['Engrenagem','Ver como uma engrenagem movimenta a outra.'],['Por trás das paredes','Descobrir os canos e fios escondidos numa parede.']],
+e:['Ninguém trabalha sozinho numa obra: pedreiro, arquiteto e engenheiro trabalham em equipe.','EPIs (capacete, luvas, óculos, botas) protegem cada trabalhador e os colegas.','No arco, as pedras se apertam umas contra as outras. A última, no topo, é a pedra-chave: ela "trava" o arco. Enquanto ela não era colocada, uma fôrma de madeira segurava as pedras.','Os romanos espalharam o arco por pontes, aquedutos e prédios como o Coliseu.'],
+m:[[I,['Use o vestiário para falar dos EPIs e de trabalho em equipe.','Temas: o que é uma construção, profissões, construir casas com blocos em grupo.','Pergunte: o que precisamos para construir uma casa? Quem trabalha numa obra?']],[F1,['Arco romano e aquedutos; o Arco da Lapa, no Rio, foi um aqueduto.','Aprofunde EPIs e profissões.']],[F2,['Roma: expansão do Império e arquitetura monumental.','Por que planejar onde passam canos e fios antes de construir?','Arcos romanos e ogivais em portas, pontes, abóbadas e barragens.']],[EM,['Roda de conversa: construções que mudaram a história e as profissões da construção civil.']]],
+s:['Não deixe subir na parte de cima do caminhão no meio do espaço.','Na parte superior, onde se colocam os blocos nas sacolas pretas: ninguém coloca o corpo para fora do aro nem entra nas sacolas (risco de queda).','Limite de subida: até 80 kg ou no máximo 15 crianças (a confirmar a regra exata).','Tirar os sapatos antes do piso superior (escorregador e piscina de bolinhas); o melhor lugar é a área dos blocos de espuma.'],
+cur:['O Arco da Lapa, cartão-postal do Rio, é o antigo Aqueduto da Carioca.','A Muralha da China foi construída para defesa militar e hoje é símbolo do país.','As pirâmides do Egito foram feitas com blocos enormes de calcário e granito.']},
+
+{id:'escalada',f:'terreo',c:'#7c93b8',n:'Escalando o Mundo',t:['Segurança'],w:1,r:'Sete paredes de escalada representam a montanha mais alta (ou mais desafiadora) de cada continente, com curiosidades sobre geografia, geologia e cultura.',
+sala:[['Monte Everest · Ásia','8.849 m, entre China e Nepal. O mais alto do mundo; cresce cerca de 4 mm por ano.'],['Aconcágua · América do Sul','6.961 m, na Argentina. O mais alto fora da Ásia.'],['Denali · América do Norte','6.190 m, no Alasca. Desde 2025 o governo dos EUA voltou a chamá-lo oficialmente de Monte McKinley.'],['Kilimanjaro · África','5.895 m, na Tanzânia. Vulcão adormecido com neve no topo, mesmo na África.'],['Elbrus · Europa','5.642 m, na Rússia. Também é um vulcão adormecido.'],['Vinson · Antártida','4.892 m. A Antártida não tem países; o Brasil tem lá a Estação Comandante Ferraz.'],['Pirâmide de Carstensz · Oceania','4.884 m, na Indonésia (Nova Guiné).'],['Jogos e testes','Teste seu conhecimento, Ajude o alpinista, Que montanha é essa?, Geologia, Mochila e Mapa do alpinista.']],
+e:['A seleção segue a lista do alpinista Reinhold Messner.','Montanhas se formam principalmente pelo choque de placas tectônicas (dobradas), por vulcões ou pela erosão do terreno em volta.','Quanto maior a altitude, menor a temperatura: por isso há neve no Kilimanjaro.','A pessoa-inspiração do espaço é o Getulinho (Getúlio Felipe): nasceu com paralisia cerebral, aprendeu a andar aos 7 anos e se tornou escalador.'],
+m:[['Berçário',['A superfície da Terra é um quebra-cabeça de placas que se mexem bem devagar. Quando duas se empurram, uma sobe: nasce a montanha, em milhões de anos.']],[I+' e '+F1,['A Terra é como uma laranja: a casca são as placas e o suco é o magma, muito quente.','Vulcão solta o "suco", que esfria, vira rocha e forma camadas: uma montanha vulcânica.','Diga a montanha e o país e pergunte de que continente ela é.']],[F2+' e '+EM,['Tectonismo e vulcanismo; altitude e clima.','Depois de cada montanha, fale do continente e suas particularidades.']]],
+s:['Criança sempre acompanhada de um adulto.','Aquecimento nas montanhas Vinson e Pirâmide de Carstensz antes de colocar o cinto.','Equipamento obrigatório em todas as montanhas com Trublue, para crianças e adultos. Só mediadores capacitados manuseiam o equipamento.','4 e 5 anos: recomendado só Kilimanjaro e Elbrus. A partir de 6 anos: todas as montanhas com cinto. Montanhas sem Trublue: livres.','Não toque na criança sem necessidade e não ajude na escalada (é papel do responsável). Ao colocar o cinto, avise onde vai tocar e pergunte se está apertado.'],
+cur:['A japonesa Junko Tabei foi a primeira mulher no topo do Everest, em 1975.','A Cordilheira dos Andes é a mais extensa do mundo: cerca de 8 mil km.','Perto do Polo Sul, há meses de claridade contínua e meses de noite.']},
+
+{id:'mondrian',f:'terreo',c:'#e0423a',n:'Mondrian',r:'Exposição sobre a fase abstrata do artista holandês Piet Mondrian, com teoria das cores, estilos artísticos e história da arte.',
+sala:[['Painel de entrada','Linha do tempo com marcos e períodos da história da Arte.'],['Jogo da memória','Compara fotos de objetos comuns com objetos no estilo de Mondrian.'],['Jump in Art','Painel sobre a vida e a obra do artista e a passagem para o neoplasticismo.'],['Puzzle Mondrian Blocks','Quebra-cabeça inspirado em "Composição com grande plano vermelho, amarelo, preto, cinza e azul" (1921).'],['A magia das cores primárias','Duas paredes iluminadas com cores primárias que se sobrepõem e formam as secundárias.']],
+e:['Piet Mondrian (1872–1944) foi um pintor holandês.','No neoplasticismo, ele usou só linhas retas pretas, retângulos, as cores primárias (vermelho, amarelo, azul) e branco, preto e cinza.','Cores primárias da luz se somam e formam outras cores: é o que acontece na parede iluminada.'],
+m:[[I,['Quais cores vocês veem? Qual cor nasce quando duas luzes se encontram?','Ache formas (quadrado, retângulo) na sala e na roupa de alguém.']],[F1,['Monte o puzzle em equipe.','Ligue com formas geométricas (Matemágica e Oficina da Imaginação).']],[F2+' e '+EM,['Arte abstrata: por que um artista deixa de pintar o que vê?','Onde o estilo de Mondrian aparece hoje (moda, design, arquitetura)?']]],
+p:['Sugestões de mediação montadas a partir da proposta do espaço; o material recebido não tinha mediação.','Lista completa de períodos da linha do tempo: a confirmar.']},
+
+{id:'agriventura',f:'terreo',c:'#e6a800',n:'Agriventura',r:'O caminho dos alimentos da fazenda ao mercado e à mesa, para aproximar as crianças da vida no campo e de uma alimentação mais consciente.',
+sala:[['Fazenda da Imaginação','Árvores frutíferas, horta (cebolinha, alface, abóbora, cenoura, rabanete, pimentão), milho, curral da vaca, galinheiro, galpão de tratores e biocombustível.'],['Empório da Imaginação','Mercadinho onde o mesmo alimento aparece em formas diferentes (milho em espiga, lata, salgadinho e cereal), com ponto de farmácia.'],['Restaurante da Imaginação','A comida pronta para consumir: o fim da cadeia.']],
+e:['A sala segue os setores da economia: fazenda (produção), comércio (mercado) e consumo (restaurante).','Diferença entre alimentos in natura, minimamente processados e ultraprocessados.','Árvores frutíferas absorvem gás carbônico e liberam oxigênio.','Para dar leite, a vaca precisa ter tido um bezerro. O leite vem do capim, da ração e da água, fermentados no estômago (rúmen).','O milho foi domesticado há cerca de 9 mil anos por povos da Mesoamérica; os guaranis já o cultivavam aqui antes dos portugueses.'],
+m:[[I,['Tour para tocar e brincar com os objetos: todo mundo vira agricultor.','Qual é a sua comida favorita? Conte rapidinho de onde ela vem.','A comida chega pelo mercado, mas quem produz é o agricultor.','Caça ao tesouro em grupos: encontrar o vegetal escondido.']],[F1,['Setores primário, secundário e terciário com o exemplo do chocolate.','Herbívoros (coelho), carnívoros (lobo) e onívoros (nós).','Caça ao tesouro e uma curiosidade do vegetal encontrado.']],[F2,['Roda: o que vocês reconhecem aqui? Já viram uma vaca de perto?','Do Paleolítico (caça e coleta) ao Neolítico (agricultura perto de rios como o Nilo).','Acesso à terra, conflitos rurais e agricultura familiar.']],[EM,['Agrotóxicos: proteção das lavouras x riscos à saúde e ao ambiente.','Tratores a diesel e biocombustíveis (etanol, biodiesel, biogás).','Práticas de povos indígenas e quilombolas no cuidado com a terra.']]],
+s:['Na farmácia, fale da relação entre agricultura e remédios, mas não dê dicas de saúde nem de remédios naturais ao público.','O tema das granjas industriais (confinamento, jejum forçado) é pesado: só com turmas mais velhas.'],
+cur:['A macieira começa a dar frutos depois de uns 5 anos; Santa Catarina é o maior produtor de maçã do Brasil.','A laranja é a fruta mais produzida do país, e São Paulo lidera.','A vaca chegou ao Brasil no século XVI, trazida para São Vicente.','O mito de que manga com leite faz mal costuma ser associado ao período colonial: seria uma forma de impedir escravizados de tomar leite.','Angu e fubá vêm do milho e marcaram a alimentação de africanos escravizados.'],
+p:['Nome atual do restaurante ("da Imaginação" ou "Great Food"): a confirmar.']},
+
+{id:'formigas',f:'terreo',c:'#5bbd4a',n:'Formigas em Ação',t:['Sessões de 30 min'],r:'Os visitantes são "encolhidos" por acidente e exploram um jardim gigante e o interior de um formigueiro de saúva-limão.',
+sala:[['Sala 1 · Laboratório da Cientista','A pesquisadora apresenta a fórmula de encolhimento, espirra ao testar na maçã e acerta o público.'],['Sala 2 · Jardim Gigante','Jogos e curiosidades sobre formigas.'],['Sala 3 · Dentro do Formigueiro','Divisão de tarefas, relação com o fungo, ciclo de vida.']],
+e:['Formigas são insetos sociais (como abelhas e cupins) e surgiram há uns 130 milhões de anos, a partir de vespas.','Existem cerca de 20 mil espécies; o Brasil tem uma das maiores diversidades.','A saúva-limão é cortadeira: ela não come as folhas. Usa as folhas para cultivar um fungo, que é seu alimento.','Corpo: cabeça (antenas, olhos, mandíbulas que abrem para os lados), mesossoma (3 pares de patas) e metassoma (coração, papo, estômago).','Comunicação por feromônios: de trilha (comida), de alarme (perigo) e territorial.','Ciclo: ovo → larva → pupa → adulta (operária, macho ou rainha).','A rainha não manda: ela põe os ovos. Pode viver 15 a 20 anos.'],
+m:[[I,['"E se olhássemos as formigas bem de perto?"','No laboratório: formiga é inseto, como a borboleta; cabe na ponta do dedo, mas é fortíssima.','No jardim: marchar em fila, sempre em grupo, ajudando o colega.']],[F1+' e '+F2,['Funções da saúva-limão: rainha, operárias, soldados e machos (bitus).','Larvas são os "bebês"; pupas, os "adolescentes".','Anatomia, ciclo de vida, ninhos em árvores ou no solo, trabalho em equipe.']]],
+s:['Funciona por sessões a cada 30 minutos, com agendamento prévio.'],
+cur:['Formigas levantam objetos dezenas de vezes mais pesados que o próprio corpo.','Os montinhos de terra são restos das escavações do formigueiro.','Alguns ninhos chegam a uns 5 metros de profundidade.','Formigas estão entre os animais mais numerosos do planeta.','Depois do voo nupcial, os machos vivem pouco: algumas semanas.'],
+p:['Função das formigas "lixeiras" (o material traz só o título): a confirmar.']},
+
+{id:'pintinhos',f:'terreo',c:'#f5b800',n:'Berçário dos Pintinhos',r:'Os visitantes acompanham o nascimento de pintinhos de verdade e descobrem a importância das aves para o equilíbrio da natureza.',
+sala:[['Incubadora','Ovos em temperatura controlada e pintinhos saindo da casca.'],['Painéis','A pergunta do espaço: quem veio primeiro, o ovo ou a galinha?']],
+e:['O ovo de galinha leva cerca de 21 dias para eclodir, em temperatura em torno de 37,5 °C.','O pintinho tem uma pontinha dura no bico, o "dente do ovo", que usa para quebrar a casca e cai depois.','Primeiro ele fura a membrana e respira o ar de dentro do ovo; depois faz o primeiro furo na casca. Sair pode levar muitas horas.','Ajudar o pintinho a sair pode machucá-lo: o esforço faz parte do nascimento.','Aves polinizam, espalham sementes e controlam insetos.','Ovo ou galinha? Animais já botavam ovos com casca muito antes de existirem galinhas, então o ovo veio primeiro.'],
+m:[[I,['Quem já viu um ovo se mexer? Vamos esperar em silêncio para não assustar.','Imitem o pintinho quebrando a casca.']],[F1,['Ciclo de vida da galinha: ovo, pintinho, galinha.','O que o pintinho precisa para nascer? (calor, tempo, ar).']],[F2+' e '+EM,['Ovo ou galinha: evolução e ancestrais com ovos.','O papel das aves nos ecossistemas.']]],
+s:['Não bater no vidro nem tirar os pintinhos da incubadora.'],
+p:['Não recebemos material próprio deste espaço: a ficha foi montada a partir do guia dos freelancers e de conhecimento geral.','Regras de manuseio, higiene e destino dos pintinhos: a confirmar.']},
+
+{id:'arca',f:'terreo',c:'#c8742a',n:'A Fantástica Arca',t:['Ao ar livre'],r:'Aventura ao ar livre inspirada na fauna brasileira: no percurso, crianças e adolescentes observam, exploram e aprendem brincando em contato com a natureza.',
+sala:[['Percurso ao ar livre','Curiosidades sobre animais do Brasil ao longo do caminho.']],
+e:['O Brasil tem seis biomas: Amazônia, Mata Atlântica, Cerrado, Caatinga, Pantanal e Pampa.','É um dos países com mais espécies de animais e plantas do mundo.','Muitos animais brasileiros estão ameaçados pela perda de habitat; proteger as matas é proteger os bichos.'],
+m:[[I,['Imitem o animal que encontrarem: como ele anda? que som faz?']],[F1,['Classifique durante o percurso: quem tem penas, pelos, escamas?','Em qual bioma esse animal vive?']],[F2+' e '+EM,['Espécies ameaçadas e o que causa a ameaça.','Ligue com Nós Plantamos o Futuro (Mata Atlântica).']]],
+cur:['A onça-pintada é o maior felino das Américas.','O mico-leão-dourado só existe na natureza no estado do Rio de Janeiro.'],
+p:['Não recebemos material próprio deste espaço: a ficha foi montada a partir do guia dos freelancers e de conhecimento geral.','Quais animais aparecem no percurso e regras do espaço externo (chuva, sol, lotação): a confirmar.']},
+
+{id:'cerebro',f:'andar1',c:'#a24a7e',n:'Dentro do Cérebro',r:'Como o cérebro percebe o mundo pelos cinco sentidos: uma sala central com o cérebro gigante e quatro salas, uma para cada sentido.',
+sala:[['Sala central · Cérebro gigante','Cada cor é uma região: amarelo = lobo frontal (olfato), vermelho = parietal (tato), azul = temporal (audição), verde = occipital (visão), roxo = ínsula (paladar), branco = cerebelo (movimento e equilíbrio).'],['Sala 1 · Visão','Anatomia do olho no centro, feixes de luz que mudam a percepção, olhos que simulam problemas de visão, sombras e um stop motion.'],['Sala 2 · Olfato e Paladar','Língua e nariz gigantes com esferas para "sentir" gostos e cheiros, jogo na tela, painel do caminho do sabor até o cérebro e "Paladar em ação" (puxe as línguas).'],['Sala 3 · Tato','Homúnculo de Penfield, "raio X" dos receptores da mão, cabine das adivinhações, Braille e os três cilindros de temperatura.'],['Sala 4 · Audição','Tubo de Kundt, "Desenhe com sua voz" (laser), escala de decibéis, teste de audição em três caixas e orelha tátil.']],
+e:['Os sentidos mandam impulsos elétricos ao cérebro, que interpreta e responde em frações de segundo.','Os sentidos trabalham juntos: o sabor é a soma de paladar, olfato e tato.','Gosto são 5: doce, salgado, azedo, amargo e umami. Sabor é gosto + cheiro + textura + temperatura.','Pele é o maior órgão; o tato tem receptores de pressão, vibração, calor, frio e dor.','O olho forma a imagem de cabeça para baixo na retina; o cérebro a corrige.','Som é vibração. As células ciliadas do ouvido não se regeneram: volume alto faz mal.'],
+m:[[I,['Audição: explore, fale de cuidados (protetor, fone alto) e tente desenhar com a voz.','Tato: adivinhe o objeto na cabine só com as mãos.']],[F1+' e '+F2,['Deixe identificarem em que parte do corpo estamos e para que ela serve.','E se perdêssemos o olfato? Saberíamos que algo está pegando fogo ou estragado?','Gosto x sabor: chupe uma bala de hortelã tampando o nariz.','Audição: use o tubo de Kundt e o laser para ver o som; mude o volume e o tom.']],[EM,['Olfato e paladar mais a fundo: caminho até o cérebro, disgeusia, olfato dos cães.','Sistema auditivo completo e riscos do barulho.']]],
+s:['Na língua gigante, não ensine o "mapa da língua": mostre que é um mito.'],
+cur:['O cérebro é 2% do peso do corpo e usa mais de 20% do oxigênio.','O cerebelo ocupa 10% do encéfalo, mas tem a maioria dos neurônios.','A ideia de que pessoas lógicas usam o lado esquerdo e criativas o direito é mito: os dois lados trabalham juntos.','Cães têm cerca de 300 milhões de células olfativas; nós, uns 5 milhões.','Com o nariz entupido, a comida parece sem graça.','Na experiência dos cilindros, a mão que estava no frio sente o morno como quente.'],
+p:['Mediação por faixa para as salas de Visão e Tato: a completar.']},
+
+{id:'oficina',f:'andar1',c:'#f3a21c',n:'Oficina da Imaginação',r:'Ambiente de criatividade e construção com brinquedos de montar. Às vezes recebe oficinas especiais (robótica, cultural) e ações de parceiros.',
+sala:[['Mesas com tampo iluminado','Para montar em cima da luz.'],['Pilar imantável','Painéis magnéticos para brinquedos com ímã.'],['Mesas modulares e nichos','Mudam de formato e guardam os brinquedos.'],['Brinquedos','Marble Run (pista de bolinhas), Plus-Plus, blocos magnéticos e PlayMais.']],
+e:['A sala é para usar a imaginação e descobrir novas formas de brincar.','PlayMais é feito de milho, água e corante: gruda com um paninho úmido, sem cola.','O que a criança fizer só com PlayMais pode levar para casa.'],
+m:[[I,['Faz de conta: construa algo com uma peça escolhida.','Formas no dia a dia: triângulos viram pizza; quadrado + triângulo vira casa, e cubo + pirâmide vira casa 3D.']],[F1,['O mesmo, ligando com Mondrian e as formas geométricas.']],[F2,['"O poder dos triângulos": construir estruturas firmes usando a rigidez do triângulo.','Crie regras e desafios em equipe.']],[EM,['Desafio de engenharia: três povos elementais. Ar com Marble Run (caminhos aéreos), água com Plus-Plus (barcos e submarinos), terra com peças magnéticas.']]],
+d:'Use o tempo nesta sala para os professores levarem as crianças ao banheiro e encherem as garrafas de água.',
+p:['Lista atual de brinquedos (os materiais citam também Magforma, Cubo Magnético e Lego): a confirmar.']},
+
+{id:'biomaquina',f:'andar1',c:'#e35a5a',n:'Biomáquina',r:'O corpo humano por sistemas: como cada parte funciona e como todas trabalham juntas para manter o equilíbrio do organismo.',
+sala:[['Sistema circulatório','Coração gigante com projeção do batimento e som, interação para ouvir o próprio coração e painel de tipos sanguíneos.'],['Sistema digestório','Estômago, suco gástrico e mecanismos da sala.'],['Esquelético e muscular','Cabine do Esqueleto (pedale e veja o esqueleto se mexer), painel com articulações, curiosidades e "Nossos Músculos" (projeção no braço).'],['Sistema nervoso','TV e painel com botões que acendem o caminho até o cérebro; painel da Esclerose Múltipla com jogo do cotidiano.'],['Sistema imunológico','Defesas do corpo.'],['Outros sistemas','Respiratório, urinário e reprodutores (painéis sem texto explicativo).']],
+e:['O sangue passa duas vezes pelo coração a cada volta completa. Artérias levam do coração; veias trazem de volta; capilares fazem as trocas.','O estômago produz uns 3 litros de suco gástrico por dia. Vazio, é pequeno; cheio, chega a 1 a 1,5 litro.','Adulto tem 206 ossos (nascemos com mais, que se fundem) e cerca de 650 músculos.','Sistema nervoso: central (encéfalo e medula) e periférico (nervos). O simpático prepara para a ação; o parassimpático, para o descanso e a digestão.','Defesas do corpo: barreiras (pele, muco, lágrima, suco gástrico), resposta inata (rápida) e adaptativa (anticorpos e memória, a base das vacinas).'],
+m:[[I+' e '+F1,['Circulação é uma pista de carrinhos: o coração é o motor, as estradas são vasos, os carrinhos são o sangue.','Estômago é a máquina da fábrica: mastigar bem ajuda.','O corpo é uma casa: ossos são tijolos (toquem a cabeça: crânio; o peito: costelas), articulações são dobradiças. Façam uma careta: músculos do rosto!','Sistema nervoso é a fiação da casa; o cérebro é o computador central.']],[F2,['O corpo é uma armadura: crânio é o capacete, músculos são cordas que puxam os ossos (bíceps e tríceps).','Tipos sanguíneos e doação.']],[EM,['Troca de ideias: o que já estudaram? Use as curiosidades.','Fome física x emocional; doenças neurodegenerativas.']]],
+s:['Não dê orientação de saúde individual ao público.'],
+cur:['O coração bate cerca de 100 mil vezes por dia.','Um adulto tem uns 5 litros de sangue.','O doador universal de hemácias é O negativo; o receptor universal é AB positivo.','O fêmur é o maior e mais forte osso; o estribo, no ouvido, o menor.','O masseter, na mandíbula, é um dos músculos mais fortes.','A mucosa do estômago se renova a cada poucos dias.'],
+p:['Material do sistema reprodutor e do digestório além do estômago: a completar.']},
+
+{id:'imagineinstein',f:'andar1',c:'#3a86e0',n:'ImaginEinstein',t:['Tem rádio'],w:1,r:'38 experimentos de Física para colocar a mão na massa, divididos por cores: Mecânica e Fluidos (verde), Eletromagnetismo (azul), Som (roxo) e Óptica (amarelo).',
+grp:[['Eletromagnetismo · azul',[['Gerador de Van de Graaff','Cargas iguais se repelem: o cabelo arrepia.'],['Entre Ímãs','Atração e repulsão; quanto mais perto, mais força.'],['Freio Magnético','O ímã cria correntes na pá de metal que freiam o movimento (não é atração).'],['Circuitando','Encostou a argola no arame, o circuito fecha e acende.'],['Pilha Humana','O suor reage com duas placas de metal e gera eletricidade.'],['Bicicleta Geradora','Pedalar gira um dínamo e vira energia elétrica.'],['Globo de Plasma','Gás eletrizado brilha; o dedo atrai o raio.']]],['Som · roxo',[['Banco Musical','O corpo fecha o circuito e a música toca.'],['Harpa Laser','Cortar o feixe de luz toca uma nota.'],['Flauta Musical','A água empurra o ar dos tubos e faz som.'],['Caixa de Música','Pinos do cilindro tocam lâminas afinadas.'],['Clava Pan','Tubo curto, som agudo; tubo longo, grave.'],['Teremim','Tocado sem encostar: uma antena muda a nota, a outra o volume.']]],['Óptica · amarelo',[['Estereoscópio','Duas fotos quase iguais viram 3D.'],['Espelha-me','Espelhos plano, côncavo, convexo e ondulado.'],['Espelho Côncavo','Muitos espelhos pequenos multiplicam a imagem.'],['Discos Ilusionistas','Benham, Newton e o disco colorido: o olho mistura as cores.'],['História do Cinema','Taumatrópio e praxinoscópio: imagens rápidas parecem se mover.'],['Olho Humano','Lente e "retina" mostram miopia e hipermetropia.'],['Dissipaluz','Refração: a luz muda de direção ao passar pelos prismas.'],['Visão Animal','A mesma flor vista por abelha, cachorro, cavalo, serpente e vaca.'],['Poço Infinito','Espelho e semiespelho criam um túnel sem fim.'],['Veluzcidade','Leve o laser até o sensor usando espelhos.'],['Espectro','Das ondas de rádio aos raios gama.'],['Arcolorum','O prisma separa a luz branca em arco-íris.'],['RGB','Vermelho, verde e azul formam as cores das telas.']]],['Mecânica e Fluidos · verde',[['Cadeira Giratória','Encolher braços e pernas faz girar mais rápido.'],['Cabo de Guerra','Roldanas multiplicam a força do lado laranja.'],['Banco de Pregos','Muitos pregos dividem o peso: a pressão fica pequena.'],['Queda Livre','Sem ar, pena e bolinha caem juntas.'],['Canhão de Fumaça','Um anel de fumaça viaja girando (vórtice).'],['Pêndulo de Newton','A energia passa de esfera em esfera.'],['Trem da Inércia','A bolinha lançada volta para a chaminé.'],['Alavanca na Parede','Quanto mais longe do apoio, menos força.'],['Tornado de Fumaça','Ar girando forma um vórtice.'],['Cúpula de Vácuo','Tirando o ar em volta, a bexiga incha.'],['Asaventus','Por que o avião voa.'],['Sopro Equilibrista','A bola flutua no jato de ar.']]]],
+e:['A ideia é ver a Física no dia a dia, além das fórmulas.','Deixe testar primeiro e explique depois: "o que você acha que aconteceu?".'],
+m:[[I+' e '+F1,['Escolha poucos experimentos visuais (cabelo arrepiado, globo de plasma, pregos, queda livre).','Pergunte o que vai acontecer antes de testar.']],[F2+' e '+EM,['Agrupe por cor e ligue com o conteúdo da escola: circuitos, ondas, refração, leis de Newton.','Desafios: Veluzcidade, Cabo de Guerra com e sem roldanas.']]],
+s:['Van de Graaff: só sobe quem não tem restrição (por exemplo, marca-passo). Lista oficial de restrições: a confirmar com a coordenação.','Laser: ninguém olha diretamente para o feixe.','Sopro Equilibrista: a bola não pode ser tocada depois de equilibrada.','Espaço com rádio.'],
+cur:['O choque no escorregador acontece mais em dias secos.','O plasma forma as estrelas e é o estado da maior parte da matéria visível do universo.','O cachorro enxerga azul e amarelo; a vaca não distingue bem o vermelho.','O UV-B é o que mais queima; o UV-A envelhece a pele. Os dois aumentam o risco de câncer de pele.','Todo arco-íris é um círculo: do avião dá para vê-lo inteiro.'],
+p:['Mediação por faixa etária: a completar.','Metal das placas da Pilha Humana e o que a Bicicleta Geradora acende: a confirmar.']},
+
+{id:'plantamos',f:'andar1',c:'#2fa65b',n:'Nós Plantamos o Futuro',t:['Arvorismo','Suzano'],w:1,r:'Trilha de arvorismo pela Mata Atlântica, inspirada no Parque das Neblinas, sobre fauna, flora, plantio de eucalipto e produção de papel. Patrocínio Suzano.',
+sala:[['1 · Natureza é vida','Troncos de alturas diferentes e visores com vídeos de animais na mata.'],['2 · Flora','Totens com raízes, cascas, folhas e sementes; o tronco conta a história da árvore. Caminho: rede de cordas.'],['3 · Fauna','Painéis giratórios animal x humano, bancadas de classificação e mesa de areia com carimbos de pegadas. Caminho: cordas e troncos pendurados.'],['4 · Plantando Eucalipto','Grande tabuleiro e arte no chão com as fases do plantio. Caminho: túnel.'],['5 · Papel que nos conecta','Fabriqueta de papel, produtos e jogo da memória "materiais do futuro". Caminho: rede de cordas.'],['6 · Revisão','Bancada de levantar árvores, cilindros giratórios e gavetas; saída equilibrando num tronco.']],
+e:['A Mata Atlântica ocupa a costa leste, em 17 estados, e é um dos biomas mais ricos e ameaçados do mundo.','Restam cerca de 29% da vegetação original (somando matas em regeneração), segundo o Ministério do Meio Ambiente.','Ela regula a água e o clima, protege encostas e o solo e dá alimentos, madeira e remédios.','Espécies símbolo: pau-brasil, palmeira-juçara, jacarandá, mico-leão-dourado, onça-pintada, bromélias e orquídeas.'],
+m:[[I,['Antes: sentar no chão e explicar que é uma aventura numa trilha, com desafios; todo mundo perto; peça ajuda se precisar.','Depois: sentar num canto tranquilo e lembrar os animais, flores, tamanhos e cores.']],[F1,['Perguntas: para que servem as árvores (parada 2)? E os animais (parada 3)?','Partes da planta: raiz, caule, folhas, flores e frutos.','Achar animais com penas, quatro patas, que voam.']],[F2+' e '+EM,['A Mata Atlântica e o aquecimento global.','Durante a trilha, pensem em ideias para um futuro melhor; compartilhem no final.']]],
+s:['A sala é um percurso: converse antes e depois, não no meio.','Regras do arvorismo (idade ou altura mínima, calçado, lotação, acompanhante): a confirmar com a coordenação.'],
+cur:['A Mata Atlântica tem cerca de 20 mil espécies de plantas.','O mico-leão-dourado só existe na natureza no Rio de Janeiro.','A onça-pintada é o maior felino das Américas.','A palmeira-juçara alimenta muitos animais e ajuda a floresta a se regenerar.']},
+
+{id:'matemagica',f:'andar1',c:'#8c7ed6',n:'Matemágica',r:'Matemática com desafios de lógica e questões do dia a dia, para desfazer o mito de que é uma ciência difícil e para poucos.',
+sala:[['História e números','Origem da contagem (marcas em ossos), sumérios, egípcios e gregos.'],['Tesselação','Cobrir uma superfície sem buracos, como nas obras de Escher.'],['Ilusões matemáticas','Como o cérebro se engana com formas.'],['Tangram e Tangram com Pitágoras','Sete peças; as mesmas peças preenchem o quadrado grande e os dois pequenos.'],['Teorema de Pitágoras','a² = b² + c², sendo a a hipotenusa.'],['Torre de Hanói','Mínimo de movimentos: 2ⁿ − 1.'],['Cubo Lógico, Tetris e Sudoku','Encaixe, lógica e dedução.'],['Pirâmides de Esfera','Montar e estimar quantas bolinhas.'],['Máquina de Galton','As bolinhas caem ao acaso, mas formam uma curva de sino.'],['Inventando a roda','Rodas e pisos diferentes, e uma bicicleta de rodas quadradas que anda em piso ondulado.'],['Malba Tahan','Quatro quadros de desafios do autor de "O Homem que Calculava".'],['Mais estações','Curiosidades matemáticas, proporção áurea e Homem Vitruviano, Pantógrafo, cubos mágicos, Braquistócrona, Senoidal, Sólidos de Revolução e Geogebra.']],
+e:['A matemática nasceu da curiosidade de entender e contar o mundo.','Ligue cada estação a algo do cotidiano: escala, chance, formas, música.'],
+m:[[I,['Tesselação, Tangram e Inventando a roda.','Homem Vitruviano: quem gosta de desenhar? Compare o tamanho do pé com o antebraço.','Conchas e espirais na natureza.']],[F1,['História da matemática na Antiguidade.','Desafios de Malba Tahan com dois voluntários por vez.','Tangram: conte uma das lendas, monte o quadrado e desafie grupos a montar figuras.','Máquina de Galton: acaso e chance.']],[F2,['Pitágoras, tipos de triângulo e polígonos regulares.','Pantógrafo (Tales) e Geogebra.','Malba Tahan: palitos e triângulos equiláteros.']],[EM,['Senoidal no Geogebra (período e frequência).','Matemática nas profissões: arquitetura, engenharia, programação, medicina, artes.']]],
+cur:['O Tangram permite montar mais de 1.700 figuras.','O cubo mágico tem mais de 43 quintilhões de combinações e pode ser resolvido em até 20 movimentos.','2 é o único número primo par.','O Sudoku moderno foi criado nos EUA (1979) e ganhou o nome no Japão.','Katherine Johnson calculou trajetórias dos primeiros voos tripulados dos EUA e da Apollo 11.']},
+
+{id:'agua',f:'andar2',c:'#3e9ad6',n:'Jornada da Água',r:'Sobre a água, uma das moléculas mais importantes para a vida: de onde vem, como circula, como é tratada e como gera energia.',
+sala:[['Mesa de água','Elementos interativos para observar fenômenos da água.'],['Jogo em equipe','Como a água gera energia numa usina hidrelétrica.']],
+e:['Cerca de 70% da superfície da Terra é coberta de água, mas só uns 2,5% é água doce, e a maior parte está congelada.','A água existe nos estados sólido, líquido e gasoso e circula no ciclo da água: evaporação, condensação, precipitação e infiltração.','Para beber, a água passa por tratamento: filtração, cloração e outras etapas.','Hidrelétrica: a água represada desce, gira turbinas e gera eletricidade. É renovável, mas alaga áreas e afeta peixes e populações ribeirinhas.','Hoje as hidrelétricas geram pouco mais da metade da eletricidade do Brasil.','Água contaminada transmite doenças (cólera, hepatite A); água parada cria o mosquito da dengue.'],
+m:[['4º ano',['Transformações reversíveis: gelo vira água e volta a ser gelo; vapor vira água.','Irreversíveis: ovo cozido, papel queimado.','Ligue com a natureza: queimadas e poluição mudam a água para sempre.']],[F2+' e '+EM,['Linha do tempo: irrigação dos sumérios, controle do Nilo, aquedutos romanos, moinhos medievais.','A água nas religiões e mitologias (Iemanjá, rio Jordão, rios gregos).','Hidrovias e portos do Brasil (Santos é o maior da América Latina).']]],
+cur:['Os romanos tinham mais de 400 km de canais de água.','O Parafuso de Arquimedes ainda é usado para elevar água.','O Arco da Lapa, no Rio, foi um aqueduto.','A eletrólise separa a água em hidrogênio e oxigênio (2 para 1).'],
+p:['Lista dos aparelhos da sala e mediação para outras idades: a completar.']},
+
+{id:'volta',f:'andar2',c:'#6b2fb3',n:'Volta ao Mundo',t:['Tem rádio','Maior sala'],r:'A maior sala do Museu: uma nave do tempo percorre a história da humanidade em maquetes de blocos de montar, em 16 salas e seis eras, até a Era da Imaginação.',
+grp:[['Era Antiga',[['1 · Egito Antigo','O Nilo, os faraós, as pirâmides de Gizé (Quéops, Quéfren, Miquerinos) e o Templo de Hórus em Edfu.'],['2 · Mesopotâmia','Entre os rios Tigre e Eufrates: sumérios, escrita cuneiforme, Código de Hamurabi e os Jardins Suspensos (que talvez nunca tenham existido).']]],['Era Clássica',[['3 · Grécia (Batalha dos Gregos)','Pólis independentes; hoplitas (infantaria pesada) em falange; Guerra do Peloponeso entre Atenas e Esparta.'],['4 · Roma Antiga','Monarquia, República e Império; Coliseu, Circo Máximo e aquedutos.'],['5 · Jerusalém','Cidade sagrada para judeus, cristãos e muçulmanos; o Segundo Templo e a destruição em 70 d.C.']]],['Idade Média',[['6 · Notre-Dame','Gótico: arcos em ogiva, rosáceas e gárgulas. Pegou fogo em 2019 e reabriu em dezembro de 2024.'],['7 · Castelos','Do castelo de madeira sobre um morro (motte) às fortalezas de pedra.'],['8 · Cidade Proibida','Palácio dos imperadores da China em Pequim, construído entre 1406 e 1420.'],['9 · Mesoamérica','Maias e astecas: cidades, calendários, chinampas e a chegada dos espanhóis.']]],['Era Moderna',[['10 · Ilha Pirata','A era de ouro da pirataria (c. 1650–1730), corsários, Tortuga, Nassau e Port Royal.'],['11 · Legados de Roma','Fontana di Trevi (concluída em 1762), no fim do aqueduto Aqua Virgo.']]],['Era Contemporânea',[['12 · Londres','Tower Bridge, Palácio de Westminster, Big Ben e cabines vermelhas.'],['13 · Paris','Torre Eiffel (1889), feita para os 100 anos da Revolução Francesa.'],['14 · Titanic','Afundou em 15 de abril de 1912; mais de 1.500 mortos.'],['15 · Cidade Moderna','Das primeiras cidades (Uruk) à Opera House de Sydney e aos estádios.'],['16 · São Paulo','Fundação em 1554, MASP, Memorial da América Latina e arte urbana.']]],['Era da Imaginação',[['Final','Os visitantes constroem seus próprios monumentos com blocos e jogam.']]]],
+e:['A sala é uma linha do tempo: em cada parada, pergunte "o que acontecia no resto do mundo?".','A grande virada: de nômades a sedentários. Com a agricultura perto dos rios, surgem cidades, escrita e governos.','Idade Média: a Alta vai do século V ao X; a Baixa, do XI ao XV.'],
+m:[['Bloco 1',['Egito e Mesopotâmia: por que as pessoas eram nômades? O que muda quando aprendem a plantar?','Perto dos rios surgem cidades, faraós e ensis, teocracia, hieróglifos e cuneiforme.']],['Bloco 2',['Grécia: pólis (Atenas, Esparta, Tebas, Corinto, Rodes).','Roma: lenda de Rômulo e Remo e a fundação histórica.','Jerusalém: tom neutro, cidade sagrada para três religiões.']],['Bloco 3',['Idade Média: feudalismo, Igreja, cruzadas.','Enquanto isso, a China inventava a pólvora e a impressão com blocos de madeira.']],['Depois',['Piratas, cidades modernas, Titanic e São Paulo: ligue com a cidade onde a turma vive.']]],
+s:['Espaço com rádio.','Jerusalém é tema religioso e político sensível: fale com neutralidade.'],
+cur:['Os 72 nomes gravados na Torre Eiffel são de cientistas e engenheiros.','No verão, a Torre Eiffel fica uns 15 cm mais alta por causa da dilatação do ferro.','Os destroços do Titanic foram achados em 1985, a 3.800 m de profundidade.','A Cidade Proibida tem 980 edifícios e foi lar de 24 imperadores.','A Pirâmide de Kukulkán, em Chichén Itzá, soma 365 degraus.','A Tower Bridge é de 1894; a London Bridge é outra ponte.','"O Escolar", do acervo do MASP, é de Van Gogh.'],
+p:['O roteiro "Ideia de Mediação" está incompleto a partir da Grécia: completar.']},
+
+{id:'construindo',f:'andar2',c:'#3e7a8c',n:'Construindo o Futuro',t:['Banco Safra'],r:'Jogo em seis etapas sobre educação financeira: decisões sobre dinheiro, consumo consciente, planejamento e investimentos, num ambiente entre a realidade e a fantasia.',
+sala:[['Jogo 1 · Escambo','O mundo antes do dinheiro: trocas, com assistente virtual nas telas e painel da história do dinheiro.'],['Jogo 2 · Universidade do Conhecimento','Estudar como investimento no futuro.'],['Jogo 3 · Mercado dos Sonhos','Prateleiras de essenciais, lazer e bens, e o caixa: escolher dentro do orçamento.'],['Jogo 4 · Mar de Oportunidades','Pescaria: aproveitar oportunidades no tempo certo.'],['Jogo 5 · Investimento','Qual é o seu perfil de investidor?'],['Jogo 6 · Acompanhe sua Trajetória','O resultado das escolhas ao longo do jogo.']],
+e:['Antes do dinheiro, as pessoas trocavam mercadorias (escambo); o dinheiro facilitou as trocas.','Necessidade x desejo: primeiro o essencial, depois o resto.','Planejar é decidir hoje pensando no amanhã: guardar um pouco faz diferença.','Estudar é um investimento que dura a vida toda.'],
+m:[[I+' e '+F1,['Escambo: o que você trocaria pelo seu lanche?','No mercado: o que é preciso e o que é vontade?']],[F2,['Orçamento: quanto entra e quanto sai.','Por que guardar dinheiro? Para emergências e para sonhos.']],[EM,['Juros trabalhando a favor (poupar) e contra (dívida).','Perfil de investidor: risco e prazo. Não indique produtos financeiros.']]],
+s:['Fale de conceitos, nunca recomende bancos, produtos ou investimentos.'],
+p:['Regras de cada jogo, textos dos painéis e mediação oficial: a completar (o material recebido era o projeto da sala).']},
+
+{id:'kepler',f:'andar2',c:'#1f3566',n:'Missão Kepler',t:['Máx. 20 min'],r:'Desafio de lógica para lançar um foguete: a equipe resolve quatro desafios usando as pistas do painel e do manual de instruções.',
+sala:[['Desafio 1','Senha de Lançamento.'],['Desafio 2','Transporte de Materiais.'],['Desafio 3','Transmissão ao Vivo.'],['Desafio 4','Rota de Viagem.']],
+e:['O nome lembra Johannes Kepler, astrônomo que descreveu como os planetas giram em torno do Sol, e o telescópio espacial Kepler, da NASA, que encontrou milhares de planetas fora do Sistema Solar.','O segredo é ler com atenção, dividir tarefas e conferir as pistas em equipe.'],
+m:[[F1,['Leia o manual em voz alta com a turma e divida funções: quem lê, quem procura, quem confere.']],[F2+' e '+EM,['Depois da missão: o que funcionou na equipe? Onde travaram?','Ligue com astronomia e com o trabalho de cientistas em missões reais.']]],
+s:['Tempo máximo de 20 minutos por equipe.','Não entregue as respostas: dê dicas sobre onde procurar.'],
+p:['Não recebemos material próprio deste espaço: a ficha foi montada a partir do guia dos freelancers.','Tamanho das equipes, idade mínima e funcionamento de cada desafio: a confirmar.']}
+];
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+const flat=s=>[s.n,s.r,(s.t||[]).join(' '),JSON.stringify(s.sala||[]),JSON.stringify(s.grp||[]),(s.e||[]).join(' '),(s.cur||[]).join(' ')].join(' ');
+S.forEach(s=>s.txt=norm(flat(s)));
+
+let floor='todos';
+const fl=document.getElementById('floors'),list=document.getElementById('list'),q=document.getElementById('q');
+fl.innerHTML=[['todos','Todos'],...FL].map(([i,n])=>`<button data-f="${i}" aria-pressed="${i===floor}">${n}</button>`).join('');
+const tags=s=>`<div class="tags">${(s.t||[]).map(t=>`<span class="tag${s.w&&/Segurança|Arvorismo/.test(t)?' w':''}">${t}</span>`).join('')}</div>`;
+function drawList(){
+  const t=norm(q.value.trim());let html='';
+  for(const [fid,fn] of FL){
+    if(floor!=='todos'&&floor!==fid)continue;
+    const ss=S.filter(s=>s.f===fid&&(!t||s.txt.includes(t)));
+    if(!ss.length)continue;
+    html+=`<h3 class="fh">${fn} <small>${ss.length} ${ss.length>1?'espaços':'espaço'}</small></h3><div class="grid">${ss.map(s=>`<a class="sp" style="--c:${s.c}" href="#esp-${s.id}"><b>${s.n}</b><span>${s.r.split('. ')[0]}.</span>${s.t?tags(s):''}</a>`).join('')}</div>`;
+  }
+  list.innerHTML=html||'<p class="empty">Nada encontrado. Tente outra palavra.</p>';
+}
+fl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;floor=b.dataset.f;fl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawList()});
+q.addEventListener('input',drawList);
+drawList();
+
+const det=document.getElementById('det');
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+function drawDet(id){
+  const i=S.findIndex(s=>s.id===id);const s=S[i];if(!s)return false;
+  const fn=FL.find(f=>f[0]===s.f)[1];
+  const rooms=s.grp?s.grp.map(([g,it])=>`<h4>${g}</h4>`+it.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')).join(''):(s.sala||[]).map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('');
+  const prev=S[i-1],next=S[i+1];
+  det.innerHTML=`<a class="back" href="#espacos">← Todos os espaços</a>
+<div class="dh" style="--c:${s.c}"><small>${fn}</small><h2>${s.n}</h2><p>${s.r}</p>${s.t?tags(s):''}</div>
+<div style="--c:${s.c}">
+<div class="card sec"><h3>${s.grp?'Na sala':'Na sala'}</h3><div class="rooms">${rooms}</div></div>
+${s.e?`<div class="card sec"><h3>O essencial</h3><ul class="ess">${li(s.e)}</ul></div>`:''}
+${s.m?`<div class="card sec"><h3>Mediação</h3><div class="segs" role="group" aria-label="Faixa etária">${s.m.map((x,k)=>`<button data-k="${k}" aria-pressed="${k===0}">${x[0]}</button>`).join('')}</div><ul class="ess" id="medl">${li(s.m[0][1])}</ul></div>`:''}
+${s.d?`<div class="tip sec"><h3>Dica prática</h3><p>${s.d}</p></div>`:''}
+${s.s?`<div class="warn sec"><h3>Atenção</h3><ul>${li(s.s)}</ul></div>`:''}
+${s.cur?`<div class="sec"><h3 style="font-size:20px;margin-bottom:10px">Curiosidades</h3><div class="curs">${s.cur.map(c=>`<div>${c}</div>`).join('')}</div></div>`:''}
+${s.p?`<div class="pend sec"><b>A confirmar</b><ul>${li(s.p)}</ul></div>`:''}
+</div>
+<div class="nextp">${prev?`<a class="back" href="#esp-${prev.id}">← ${prev.n}</a>`:'<span></span>'}${next?`<a class="back" href="#esp-${next.id}">${next.n} →</a>`:'<span></span>'}</div>`;
+  const segs=det.querySelector('.segs');
+  if(segs)segs.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;segs.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));document.getElementById('medl').innerHTML=li(s.m[+b.dataset.k][1])});
+  return true;
+}
+
+const V=['inicio','rotina','faixas','espacos'];
+function route(){
+  const h=location.hash.slice(1);let v='inicio',tab='inicio';
+  if(h.startsWith('esp-')&&drawDet(h.slice(4))){v='det';tab='espacos'}
+  else if(V.includes(h)){v=h;tab=h}
+  ['inicio','rotina','faixas','espacos','det'].forEach(x=>document.getElementById('v-'+x).classList.toggle('on',x===v));
+  document.querySelectorAll('nav.tabs a').forEach(a=>a.dataset.v===tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+  if(h)window.scrollTo(0,document.querySelector('.stripe').offsetTop);
+}
+addEventListener('hashchange',route);route();
+}
+</script>
+</body>
+</html>
